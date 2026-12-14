@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write the one-line alarm-clock excuse entry."""
+"""Write the one-line alarm-clock excuse entry.
+
+The clock rang on time; the five snoozed minutes got promoted to
+management, run the morning now, and fired their owner.
+"""
 
 import os
 from pathlib import Path
